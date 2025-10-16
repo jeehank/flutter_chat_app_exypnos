@@ -1,11 +1,11 @@
 import 'package:agora_uikit/agora_uikit.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/config/agora_config.dart';
-import 'package:chatapp_prathamesh/features/call/controller/call_controller.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/config/agora_config.dart';
+import 'package:chatapp_exypnos/features/call/controller/call_controller.dart';
 
-import 'package:chatapp_prathamesh/models/call.dart';
+import 'package:chatapp_exypnos/models/call.dart';
 
 class CallScreen extends ConsumerStatefulWidget {
   final String channelId;

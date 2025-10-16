@@ -1,6 +1,6 @@
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/chat/screens/mobile_chat_screen.dart';
-import 'package:chatapp_prathamesh/models/user_model.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/chat/screens/mobile_chat_screen.dart';
+import 'package:chatapp_exypnos/models/user_model.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_contacts/flutter_contacts.dart';

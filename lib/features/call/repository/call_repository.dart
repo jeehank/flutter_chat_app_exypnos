@@ -2,10 +2,10 @@ import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/call/screens/call_screen.dart';
-import 'package:chatapp_prathamesh/models/call.dart';
-import 'package:chatapp_prathamesh/models/group.dart' as model;
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/call/screens/call_screen.dart';
+import 'package:chatapp_exypnos/models/call.dart';
+import 'package:chatapp_exypnos/models/group.dart' as model;
 
 final callRepositoryProvider = Provider(
   (ref) => CallRepository(

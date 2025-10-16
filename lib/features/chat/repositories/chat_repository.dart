@@ -1,13 +1,13 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/common/providers/message_reply_provider.dart';
-import 'package:chatapp_prathamesh/common/repositories/common_firebase_storage_repository.dart';
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/models/chat_contact.dart';
-import 'package:chatapp_prathamesh/models/group.dart';
-import 'package:chatapp_prathamesh/models/message.dart';
-import 'package:chatapp_prathamesh/models/user_model.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/providers/message_reply_provider.dart';
+import 'package:chatapp_exypnos/common/repositories/common_firebase_storage_repository.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/models/chat_contact.dart';
+import 'package:chatapp_exypnos/models/group.dart';
+import 'package:chatapp_exypnos/models/message.dart';
+import 'package:chatapp_exypnos/models/user_model.dart';
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';

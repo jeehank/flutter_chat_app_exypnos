@@ -1,4 +1,4 @@
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
 
 class Message {
   final String senderId;

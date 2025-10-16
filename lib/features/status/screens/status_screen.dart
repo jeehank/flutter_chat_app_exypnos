@@ -1,5 +1,5 @@
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/models/status_model.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/models/status_model.dart';
 import 'package:flutter/material.dart';
 import 'package:story_view/story_view.dart';
 

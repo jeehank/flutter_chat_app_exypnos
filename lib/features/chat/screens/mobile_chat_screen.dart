@@ -1,10 +1,10 @@
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
-import 'package:chatapp_prathamesh/features/call/controller/call_controller.dart';
-import 'package:chatapp_prathamesh/features/call/screens/call_pickup_screen.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/bottom_chat_field.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/chat_list.dart';
-import 'package:chatapp_prathamesh/models/user_model.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/features/call/controller/call_controller.dart';
+import 'package:chatapp_exypnos/features/call/screens/call_pickup_screen.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/bottom_chat_field.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/chat_list.dart';
+import 'package:chatapp_exypnos/models/user_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

@@ -1,17 +1,17 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/common/widgets/error.dart';
-import 'package:chatapp_prathamesh/features/auth/screens/login_screen.dart';
-import 'package:chatapp_prathamesh/features/auth/screens/otp_screen.dart';
-import 'package:chatapp_prathamesh/features/auth/screens/user_information_screen.dart';
-import 'package:chatapp_prathamesh/features/chat/screens/mobile_chat_screen.dart';
-import 'package:chatapp_prathamesh/features/group/screens/create_group_screen.dart';
-import 'package:chatapp_prathamesh/features/select_contacts/screens/select_contacts_screen.dart';
-import 'package:chatapp_prathamesh/features/status/screens/confirm_status_screen.dart';
-import 'package:chatapp_prathamesh/features/settings/screen/settings.dart';
-import 'package:chatapp_prathamesh/features/status/screens/status_screen.dart';
-import 'package:chatapp_prathamesh/features/search/screen/search.dart';
-import 'package:chatapp_prathamesh/models/status_model.dart';
+import 'package:chatapp_exypnos/common/widgets/error.dart';
+import 'package:chatapp_exypnos/features/auth/screens/login_screen.dart';
+import 'package:chatapp_exypnos/features/auth/screens/otp_screen.dart';
+import 'package:chatapp_exypnos/features/auth/screens/user_information_screen.dart';
+import 'package:chatapp_exypnos/features/chat/screens/mobile_chat_screen.dart';
+import 'package:chatapp_exypnos/features/group/screens/create_group_screen.dart';
+import 'package:chatapp_exypnos/features/select_contacts/screens/select_contacts_screen.dart';
+import 'package:chatapp_exypnos/features/status/screens/confirm_status_screen.dart';
+import 'package:chatapp_exypnos/features/settings/screen/settings.dart';
+import 'package:chatapp_exypnos/features/status/screens/status_screen.dart';
+import 'package:chatapp_exypnos/features/search/screen/search.dart';
+import 'package:chatapp_exypnos/models/status_model.dart';
 import 'package:flutter/material.dart';
 
 Route<dynamic> generateRoute(RouteSettings settings) {

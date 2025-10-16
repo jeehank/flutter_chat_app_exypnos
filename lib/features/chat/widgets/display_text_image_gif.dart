@@ -1,7 +1,7 @@
 import 'package:audioplayers/audioplayers.dart';
 import 'package:cached_network_image/cached_network_image.dart';
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/video_player_item.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/video_player_item.dart';
 import 'package:flutter/material.dart';
 
 class DisplayTextImageGIF extends StatelessWidget {

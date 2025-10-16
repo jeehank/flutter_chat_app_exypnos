@@ -1,7 +1,7 @@
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/features/status/controller/status_controller.dart';
-import 'package:chatapp_prathamesh/features/status/screens/status_screen.dart';
-import 'package:chatapp_prathamesh/models/status_model.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/features/status/controller/status_controller.dart';
+import 'package:chatapp_exypnos/features/status/screens/status_screen.dart';
+import 'package:chatapp_exypnos/models/status_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

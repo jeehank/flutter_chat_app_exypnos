@@ -1,9 +1,9 @@
 import 'package:cloud_firestore/cloud_firestore.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:chatapp_prathamesh/features/call/controller/call_controller.dart';
-import 'package:chatapp_prathamesh/features/call/screens/call_screen.dart';
-import 'package:chatapp_prathamesh/models/call.dart';
+import 'package:chatapp_exypnos/features/call/controller/call_controller.dart';
+import 'package:chatapp_exypnos/features/call/screens/call_screen.dart';
+import 'package:chatapp_exypnos/models/call.dart';
 
 class CallPickupScreen extends ConsumerWidget {
   final Widget scaffold;

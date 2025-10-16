@@ -1,8 +1,8 @@
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/features/chat/controller/chat_controller.dart';
-import 'package:chatapp_prathamesh/features/chat/screens/mobile_chat_screen.dart';
-import 'package:chatapp_prathamesh/models/chat_contact.dart';
-import 'package:chatapp_prathamesh/models/group.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/features/chat/controller/chat_controller.dart';
+import 'package:chatapp_exypnos/features/chat/screens/mobile_chat_screen.dart';
+import 'package:chatapp_exypnos/models/chat_contact.dart';
+import 'package:chatapp_exypnos/models/group.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:intl/intl.dart';

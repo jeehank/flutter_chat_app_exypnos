@@ -1,5 +1,5 @@
-import 'package:chatapp_prathamesh/features/auth/screens/login_screen.dart';
-import 'package:chatapp_prathamesh/chatapptheme.dart';
+import 'package:chatapp_exypnos/features/auth/screens/login_screen.dart';
+import 'package:chatapp_exypnos/chatapptheme.dart';
 import 'package:flutter/material.dart';
 
 class LandingScreen extends StatelessWidget {

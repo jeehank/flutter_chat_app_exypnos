@@ -1,5 +1,5 @@
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
 
 class MessageReply {
   final String message;

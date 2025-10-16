@@ -1,5 +1,5 @@
-import 'package:chatapp_prathamesh/common/providers/message_reply_provider.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/display_text_image_gif.dart';
+import 'package:chatapp_exypnos/common/providers/message_reply_provider.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/display_text_image_gif.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

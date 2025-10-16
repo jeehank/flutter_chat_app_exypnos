@@ -1,10 +1,10 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/common/providers/message_reply_provider.dart';
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/chat/controller/chat_controller.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/message_reply_preview.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/providers/message_reply_provider.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/chat/controller/chat_controller.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/message_reply_preview.dart';
 import 'package:emoji_picker_flutter/emoji_picker_flutter.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

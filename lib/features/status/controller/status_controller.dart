@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
-import 'package:chatapp_prathamesh/features/status/repository/status_repository.dart';
-import 'package:chatapp_prathamesh/models/status_model.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/features/status/repository/status_repository.dart';
+import 'package:chatapp_exypnos/models/status_model.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

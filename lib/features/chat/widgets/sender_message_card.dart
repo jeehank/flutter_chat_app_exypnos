@@ -1,5 +1,5 @@
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/display_text_image_gif.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/display_text_image_gif.dart';
 import 'package:flutter/material.dart';
 import 'package:swipe_to/swipe_to.dart';
 

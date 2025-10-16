@@ -1,10 +1,10 @@
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/common/providers/message_reply_provider.dart';
-import 'package:chatapp_prathamesh/common/widgets/loader.dart';
-import 'package:chatapp_prathamesh/features/chat/controller/chat_controller.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/my_message_card.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/sender_message_card.dart';
-import 'package:chatapp_prathamesh/models/message.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/providers/message_reply_provider.dart';
+import 'package:chatapp_exypnos/common/widgets/loader.dart';
+import 'package:chatapp_exypnos/features/chat/controller/chat_controller.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/my_message_card.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/sender_message_card.dart';
+import 'package:chatapp_exypnos/models/message.dart';
 import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/scheduler.dart';

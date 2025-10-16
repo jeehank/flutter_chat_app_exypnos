@@ -1,5 +1,5 @@
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
 import 'package:country_picker/country_picker.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';

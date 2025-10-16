@@ -1,14 +1,14 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
-import 'package:chatapp_prathamesh/features/chat/widgets/contacts_list.dart';
-import 'package:chatapp_prathamesh/features/group/screens/create_group_screen.dart';
-import 'package:chatapp_prathamesh/features/search/screen/search.dart';
-import 'package:chatapp_prathamesh/features/select_contacts/screens/select_contacts_screen.dart';
-import 'package:chatapp_prathamesh/features/settings/screen/settings.dart';
-import 'package:chatapp_prathamesh/features/status/screens/confirm_status_screen.dart';
-import 'package:chatapp_prathamesh/features/status/screens/status_contacts_screen.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/features/chat/widgets/contacts_list.dart';
+import 'package:chatapp_exypnos/features/group/screens/create_group_screen.dart';
+import 'package:chatapp_exypnos/features/search/screen/search.dart';
+import 'package:chatapp_exypnos/features/select_contacts/screens/select_contacts_screen.dart';
+import 'package:chatapp_exypnos/features/settings/screen/settings.dart';
+import 'package:chatapp_exypnos/features/status/screens/confirm_status_screen.dart';
+import 'package:chatapp_exypnos/features/status/screens/status_contacts_screen.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 

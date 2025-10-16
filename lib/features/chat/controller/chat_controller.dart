@@ -2,13 +2,13 @@ import 'dart:io';
 
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:chatapp_prathamesh/common/enums/message_enum.dart';
-import 'package:chatapp_prathamesh/common/providers/message_reply_provider.dart';
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
-import 'package:chatapp_prathamesh/features/chat/repositories/chat_repository.dart';
-import 'package:chatapp_prathamesh/models/chat_contact.dart';
-import 'package:chatapp_prathamesh/models/group.dart';
-import 'package:chatapp_prathamesh/models/message.dart';
+import 'package:chatapp_exypnos/common/enums/message_enum.dart';
+import 'package:chatapp_exypnos/common/providers/message_reply_provider.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/features/chat/repositories/chat_repository.dart';
+import 'package:chatapp_exypnos/models/chat_contact.dart';
+import 'package:chatapp_exypnos/models/group.dart';
+import 'package:chatapp_exypnos/models/message.dart';
 
 final chatControllerProvider = Provider((ref) {
   final chatRepository = ref.watch(chatRepositoryProvider);
@@ -43,54 +43,54 @@ class ChatController {
   }
 
   void sendTextMessage(
-    BuildContext context,
-    String text,
-    String recieverUserId,
-    bool isGroupChat,
-  ) {
+      BuildContext context,
+      String text,
+      String recieverUserId,
+      bool isGroupChat,
+      ) {
     final messageReply = ref.read(messageReplyProvider);
     ref.read(userDataAuthProvider).whenData(
           (value) => chatRepository.sendTextMessage(
-            context: context,
-            text: text,
-            recieverUserId: recieverUserId,
-            senderUser: value!,
-            messageReply: messageReply,
-            isGroupChat: isGroupChat,
-          ),
-        );
+        context: context,
+        text: text,
+        recieverUserId: recieverUserId,
+        senderUser: value!,
+        messageReply: messageReply,
+        isGroupChat: isGroupChat,
+      ),
+    );
     ref.read(messageReplyProvider.notifier).update((notifier) => null);
   }
 
   void sendFileMessage(
-    BuildContext context,
-    File file,
-    String recieverUserId,
-    MessageEnum messageEnum,
-    bool isGroupChat,
-  ) {
+      BuildContext context,
+      File file,
+      String recieverUserId,
+      MessageEnum messageEnum,
+      bool isGroupChat,
+      ) {
     final messageReply = ref.read(messageReplyProvider);
     ref.read(userDataAuthProvider).whenData(
           (value) => chatRepository.sendFileMessage(
-            context: context,
-            file: file,
-            recieverUserId: recieverUserId,
-            senderUserData: value!,
-            messageEnum: messageEnum,
-            ref: ref,
-            messageReply: messageReply,
-            isGroupChat: isGroupChat,
-          ),
-        );
+        context: context,
+        file: file,
+        recieverUserId: recieverUserId,
+        senderUserData: value!,
+        messageEnum: messageEnum,
+        ref: ref,
+        messageReply: messageReply,
+        isGroupChat: isGroupChat,
+      ),
+    );
     ref.read(messageReplyProvider.notifier).update((notifier) => null);
   }
 
   void sendGIFMessage(
-    BuildContext context,
-    String gifUrl,
-    String recieverUserId,
-    bool isGroupChat,
-  ) {
+      BuildContext context,
+      String gifUrl,
+      String recieverUserId,
+      bool isGroupChat,
+      ) {
     final messageReply = ref.read(messageReplyProvider);
     int gifUrlPartIndex = gifUrl.lastIndexOf('-') + 1;
     String gifUrlPart = gifUrl.substring(gifUrlPartIndex);
@@ -98,22 +98,22 @@ class ChatController {
 
     ref.read(userDataAuthProvider).whenData(
           (value) => chatRepository.sendGIFMessage(
-            context: context,
-            gifUrl: newgifUrl,
-            recieverUserId: recieverUserId,
-            senderUser: value!,
-            messageReply: messageReply,
-            isGroupChat: isGroupChat,
-          ),
-        );
+        context: context,
+        gifUrl: newgifUrl,
+        recieverUserId: recieverUserId,
+        senderUser: value!,
+        messageReply: messageReply,
+        isGroupChat: isGroupChat,
+      ),
+    );
     ref.read(messageReplyProvider.notifier).update((notifier) => null);
   }
 
   void setChatMessageSeen(
-    BuildContext context,
-    String recieverUserId,
-    String messageId,
-  ) {
+      BuildContext context,
+      String recieverUserId,
+      String messageId,
+      ) {
     chatRepository.setChatMessageSeen(
       context,
       recieverUserId,

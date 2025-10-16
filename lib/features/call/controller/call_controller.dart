@@ -3,9 +3,9 @@ import 'package:firebase_auth/firebase_auth.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 import 'package:uuid/uuid.dart';
-import 'package:chatapp_prathamesh/features/auth/controller/auth_controller.dart';
-import 'package:chatapp_prathamesh/features/call/repository/call_repository.dart';
-import 'package:chatapp_prathamesh/models/call.dart';
+import 'package:chatapp_exypnos/features/auth/controller/auth_controller.dart';
+import 'package:chatapp_exypnos/features/call/repository/call_repository.dart';
+import 'package:chatapp_exypnos/models/call.dart';
 
 final callControllerProvider = Provider((ref) {
   final callRepository = ref.read(callRepositoryProvider);

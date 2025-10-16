@@ -1,8 +1,8 @@
 import 'dart:io';
 
-import 'package:chatapp_prathamesh/common/utils/utils.dart';
-import 'package:chatapp_prathamesh/features/group/controller/group_controller.dart';
-import 'package:chatapp_prathamesh/features/group/widgets/select_contacts_group.dart';
+import 'package:chatapp_exypnos/common/utils/utils.dart';
+import 'package:chatapp_exypnos/features/group/controller/group_controller.dart';
+import 'package:chatapp_exypnos/features/group/widgets/select_contacts_group.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
